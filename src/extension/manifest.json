@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Cache Shredder",
+  "version": "1.0.0",
+  "description": "Clears the browser cache after every page load while enabled. Toggle with a single click.",
+  "permissions": [
+    "browsingData",
+    "storage",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "*://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Cache Shredder enabled",
+    "default_icon": {
+      "16": "icon-on-16.png",
+      "32": "icon-on-32.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
